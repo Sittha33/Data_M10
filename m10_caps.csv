@@ -1,0 +1,7 @@
+product,asset,cap,effective_from,effective_to,source
+CC,,0.16,2020-08-01,,"BOT FPG. 11/2563, p. 7"
+PL,,0.25,2020-08-01,,"BOT FPG. 12/2563, p. 7 (non-title)"
+PL,,0.28,2018-03-30,2020-07-31,"BOT FPG. 15/2560, p. 5 (history only)"
+HP,new_car,0.1,2025-12-03,,"BOT 55/2568, p. 46"
+HP,used_car,0.15,2025-12-03,,"BOT 55/2568, p. 46"
+HP,motorcycle,0.23,2025-12-03,,"BOT 55/2568, p. 46"
